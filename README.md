@@ -64,28 +64,30 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HollyHR provides simple HR software for small UK teams, offering people records, holiday, sickness, document management and onboarding in one place. It is free for up to 10 active employees and targets small businesses seeking an easy-to-use HR solution.
+HollyHR provides simple HR software for small UK teams, offering people records, holiday, sickness, document management and onboarding in one place. It is free for up to 10 active employees and targets small businesses seeking an easy-to-use HR solution. The platform streamlines HR processes, supports compliance with UK employment regulations, and integrates with popular payroll and collaboration tools, delivering a unified experience for managing staff, time off, and HR documentation.
 
-**Areas:** HR · SaaS · UK · Small Business · Payroll
+**Areas:** Human Resources · Software-as-a-Service · United Kingdom · Small Business · Payroll
 
 ## HollyHR on APIs.io
 
 Everything profiled for HollyHR is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hollyhr-com/](https://apis.io/providers/hollyhr-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (14)
 
-- [HollyHR Hollyhr API](https://apis.io/apis/hollyhr-com/hollyhr-com-hollyhr-api/) — The Hollyhr API from HollyHR — 1 operation(s) for hollyhr.
-- [HollyHR MCP API](https://apis.io/apis/hollyhr-com/hollyhr-com-mcp-api/) — The Mcp API from HollyHR — 1 operation(s) for mcp.
-- [HollyHR Me API](https://apis.io/apis/hollyhr-com/hollyhr-com-me-api/) — The Me API from HollyHR — 1 operation(s) for me.
-- [HollyHR Metadata API](https://apis.io/apis/hollyhr-com/hollyhr-com-metadata-api/) — The Metadata API from HollyHR — 1 operation(s) for metadata.
 - [HollyHR Org Units API](https://apis.io/apis/hollyhr-com/hollyhr-com-org-units-api/) — The Org Units API from HollyHR — 1 operation(s) for org units.
-- [HollyHR Payroll Readiness Export API](https://apis.io/apis/hollyhr-com/hollyhr-com-payroll-readiness-export-api/) — The Payroll Readiness Export API from HollyHR — 1 operation(s) for payroll readiness export.
 - [HollyHR People API](https://apis.io/apis/hollyhr-com/hollyhr-com-people-api/) — The People API from HollyHR — 7 operation(s) for people.
-- [HollyHR Reference API](https://apis.io/apis/hollyhr-com/hollyhr-com-reference-api/) — The Reference API from HollyHR — 1 operation(s) for reference.
-- [HollyHR Sse Disabled API](https://apis.io/apis/hollyhr-com/hollyhr-com-sse-disabled-api/) — The Sse Disabled API from HollyHR — 1 operation(s) for sse disabled.
 - [HollyHR Time Off API](https://apis.io/apis/hollyhr-com/hollyhr-com-time-off-api/) — The Time Off API from HollyHR — 1 operation(s) for time off.
 - [HollyHR Webhooks API](https://apis.io/apis/hollyhr-com/hollyhr-com-webhooks-api/) — The Webhooks API from HollyHR — 8 operation(s) for webhooks.
 - [HollyHR Working Patterns API](https://apis.io/apis/hollyhr-com/hollyhr-com-working-patterns-api/) — The Working Patterns API from HollyHR — 1 operation(s) for working patterns.
+- [HollyHR Custom Fields API](https://apis.io/apis/hollyhr-com/hollyhr-com-custom-fields-api/) — Custom field definitions and person custom-field values for provider and partner mappings.
+- [HollyHR Documents API](https://apis.io/apis/hollyhr-com/hollyhr-com-documents-api/) — Read-only document metadata; file bytes are not exposed.
+- [HollyHR Employers API](https://apis.io/apis/hollyhr-com/hollyhr-com-employers-api/) — The employer register: your own companies and any employer-of-record contracting entities. Dated employer, employment country and payroll handling live on…
+- [HollyHR Exports API](https://apis.io/apis/hollyhr-com/hollyhr-com-exports-api/) — Safe export packages for operational handoff. Native payroll/accounting connectors and raw payroll-sensitive values are not exposed.
+- [HollyHR Integrations API](https://apis.io/apis/hollyhr-com/hollyhr-com-integrations-api/) — The Integrations API from HollyHR — 1 operation(s) for integrations.
+- [HollyHR Meta API](https://apis.io/apis/hollyhr-com/hollyhr-com-meta-api/) — API-key context.
+- [HollyHR Organisation API](https://apis.io/apis/hollyhr-com/hollyhr-com-organisation-api/) — Safe company profile and active location reads.
+- [HollyHR Provider Mappings API](https://apis.io/apis/hollyhr-com/hollyhr-com-provider-mappings-api/) — Active external/provider ID reconciliation metadata. Requires provider_mappings:read plus the relevant resource read scope.
+- [HollyHR Reference Data API](https://apis.io/apis/hollyhr-com/hollyhr-com-reference-data-api/) — Read-only low-PII lookup catalogues.
 
 ### Published properties
 
@@ -96,6 +98,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Hollyhr Com Webhooks](https://apis.io/asyncapis/hollyhr-com/hollyhr-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HollyHR Agentic Access](https://apis.io/agentic-access/hollyhr-com/hollyhr-com-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -120,13 +128,14 @@ Spectral rulesets for the provider's contracts.
 
 - [HollyHR API Rules](https://apis.io/rules/hollyhr-com/hollyhr-com-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [HollyHR Authentication](https://apis.io/security/hollyhr-com/hollyhr-com-authentication/)
 - [HollyHR Domain Security](https://apis.io/security/hollyhr-com/hollyhr-com-domain-security/)
 - [HollyHR Trust Center](https://apis.io/security/hollyhr-com/hollyhr-com-trust-center/)
+- [HollyHR Vulnerability Disclosure](https://apis.io/security/hollyhr-com/hollyhr-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -149,6 +158,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://developers.hollyhr.com/quickstart)
 - [API reference](https://developers.hollyhr.com/llms.txt)
 - [Pricing](https://www.hollyhr.com/pricing)
+- [Sign up](https://app.hollyhr.com/signup)
 - [Support](https://www.hollyhr.com/help)
 - [Changelog](https://developers.hollyhr.com/changelog)
 - [Security](https://www.hollyhr.com/security)
@@ -159,31 +169,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.8** — strong · rubric 0.27.0 · scored 2026-11-11
+**Kin Score 62.2** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 61.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 39.5 |
+| Discoverability | 73.2 |
+| Contract quality | 81.0 |
+| Contract governance | 22.0 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 75.8 |
+| Access clarity | 63.8 |
 
-**Agent readiness 45.2** — agent-ready (gated down from agent-native)
+**Agent readiness 53.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | documented (partial credit) |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | yes |
 | Consent Identity | — |
@@ -193,9 +203,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 29.4** — Employment & Payroll
 
